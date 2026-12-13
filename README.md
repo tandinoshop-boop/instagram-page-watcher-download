@@ -4,6 +4,8 @@
 
 ## دانلود
 
+لینک کوتاه: https://ipw.tandinoshop.workers.dev
+
 نسخهٔ ۱.۵.۲۴:
 
 | فایل | کار |
