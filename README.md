@@ -11,7 +11,7 @@
 | `Instagram-Page-Watcher-Setup-1.5.24.exe` | نسخهٔ نصبی. بعد از نصب از منوی شروع باز می‌شود. |
 | `Instagram-Page-Watcher-1.5.24-portable.exe` | بدون نصب. فایل را اجرا کن. |
 | `Instagram-Page-Watcher-Android-1.0.0.apk` | نسخهٔ اندروید. |
-| `Dezh-Android-1.0.0.apk` | نسخهٔ اندروید (سبک). |
+| `Dezh-Android-1.0.0.apk` | نسخهٔ اندروید (مدیریت و گزارشات کاربران). |
 
 فایل‌ها در صفحهٔ [Releases](../../releases/latest) هم هستند.
 
