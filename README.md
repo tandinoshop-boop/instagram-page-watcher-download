@@ -14,8 +14,8 @@
 | `Instagram-Page-Watcher-1.5.32-portable.exe` | بدون نصب. فایل را اجرا کن. |
 | `Instagram-Page-Watcher-Android-2.5.0.apk` | اپ گوشی: رصد پیج، ربات و کلیدواژه. |
 | `Dezh-Android-2.0.0.apk` | اپ گوشی دژ. |
-
 | `Instagram-Comment-Finder-Android-2.0.0.apk` | اپ گوشی: یابندهٔ کامنت. اسکن، تحلیل، فیلتر و CSV روی گوشی. |
+
 فایل‌ها در صفحهٔ [Releases](../../releases/latest) هم هستند.
 
 ## یابندهٔ کامنت ۲.۰.۰ (اپ گوشی)
