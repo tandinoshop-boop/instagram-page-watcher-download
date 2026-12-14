@@ -12,11 +12,15 @@
 | --- | --- |
 | `Instagram-Page-Watcher-Setup-1.5.32.exe` | نسخهٔ نصبی. بعد از نصب از منوی شروع باز می‌شود. |
 | `Instagram-Page-Watcher-1.5.32-portable.exe` | بدون نصب. فایل را اجرا کن. |
-| `Instagram-Page-Watcher-Android-2.4.1.apk` | اپ گوشی: رصد پیج، ربات و کلیدواژه. |
+| `Instagram-Page-Watcher-Android-2.4.2.apk` | اپ گوشی: رصد پیج، ربات و کلیدواژه. |
 | `Dezh-Android-2.0.0.apk` | اپ گوشی دژ. |
 
 فایل‌ها در صفحهٔ [Releases](../../releases/latest) هم هستند.
 
+## تازه در ۲.۴.۲ (اپ گوشی)
+
+- «با اکانت من» برای همهٔ پیام‌رسان‌ها نشان داده می‌شود، نه فقط روبیکا.
+- روبیکا ورود با شماره و کد دارد؛ بقیه فعلاً با توکن ربات وصل می‌شوند.
 ## تازه در ۲.۴.۱ (اپ گوشی)
 
 - دکمهٔ «ذخیره کوکی» در کارت ورود داشبورد اضافه شد.
@@ -70,7 +74,7 @@ Get-FileHash .\Instagram-Page-Watcher-Setup-1.5.32.exe -Algorithm SHA256
 | --- | --- |
 | Setup 1.5.32 | `0397bfdc7aa9044e6bcaed89990bc1917d4665133e71b32393bc0b999df0daff` |
 | Portable 1.5.32 | `fa78a6f1070baef74b6cabd67ecf4baca1b732c2ef290e499ec3c2c1c6755ada` |
-| Android 2.4.1 | `c04034c0977314e25970fca701eef1b926bd680772c3c3f6ebfbb1f139445e83` |
+| Android 2.4.2 | `440f4984caed37c18d5b1a70ab9e85cae5a6b25882d0bab7c618da2b985266fc` |
 
 ## پشتیبانی
 
