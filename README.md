@@ -52,8 +52,8 @@ Get-FileHash .\Instagram-Page-Watcher-Setup-1.5.26.exe -Algorithm SHA256
 
 | فایل | هش |
 | --- | --- |
-| Setup 1.5.26 | `2d1f7d8db19d0dae7ac881818f1619d99a54d5b7e3adfb7339bd35ce8116148e` |
-| Portable 1.5.26 | `233ef0b0b29301bdb9fe2a63dbbabece203d555bc0f582009c065fa40bd21083` |
+| Setup 1.5.26 | `2b895c247d10c99e768a2a315cbd1a97b54cb8788b6ef245dbcdd004033312d9` |
+| Portable 1.5.26 | `be7a0ea4af5fafa153fe1d517fc3028512fa3f0b8248ff29274bb98e7308a89f` |
 
 ## پشتیبانی
 
