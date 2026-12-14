@@ -15,7 +15,16 @@
 | `Instagram-Page-Watcher-Android-2.5.0.apk` | اپ گوشی: رصد پیج، ربات و کلیدواژه. |
 | `Dezh-Android-2.0.0.apk` | اپ گوشی دژ. |
 
+| `Instagram-Comment-Finder-Android-2.0.0.apk` | اپ گوشی: یابندهٔ کامنت. اسکن، تحلیل، فیلتر و CSV روی گوشی. |
 فایل‌ها در صفحهٔ [Releases](../../releases/latest) هم هستند.
+
+## یابندهٔ کامنت ۲.۰.۰ (اپ گوشی)
+
+- اپ روی خود گوشی کار می‌کند و به نسخهٔ ویندوز نیاز ندارد.
+- ورود اینستاگرام داخل اپ، اسکن کامنت پست‌ها و پاسخ‌ها.
+- تحلیل، جست‌وجو، فیلتر، شمارش و خروجی CSV در پوشهٔ `Download/InstagramCommentFinder`.
+- بررسی کد لایسنس روی گوشی.
+- کلید امضای این نسخه تازه است. اگر نسخهٔ ۱.۰.۰ نصب است، اول آن را حذف کن.
 
 ## تازه در ۲.۵.۰ (اپ گوشی)
 
@@ -80,6 +89,7 @@ Get-FileHash .\Instagram-Page-Watcher-Setup-1.5.32.exe -Algorithm SHA256
 | Setup 1.5.32 | `0397bfdc7aa9044e6bcaed89990bc1917d4665133e71b32393bc0b999df0daff` |
 | Portable 1.5.32 | `fa78a6f1070baef74b6cabd67ecf4baca1b732c2ef290e499ec3c2c1c6755ada` |
 | Android 2.5.0 | `822bc66697f5a9f69b4ba836f5242f48285db54af76e1059f1475c615ed8ce09` |
+| Comment Finder 2.0.0 | `b2eb51ca744486f06422ed7ce7ad1549ba26d71a1959b27306054a188e865b5d` |
 
 ## پشتیبانی
 
