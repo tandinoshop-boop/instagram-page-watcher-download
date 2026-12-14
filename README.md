@@ -39,8 +39,8 @@ Get-FileHash .\Instagram-Page-Watcher-Setup-1.5.24.exe -Algorithm SHA256
 | --- | --- |
 | Setup 1.5.24 | `1fb639814a0f2c288471d7f703a10f8c24178d0c44908406ecf71382f412eb3c` |
 | Portable 1.5.24 | `27cbb49792512333da89212aa6a7af0199baf6b2e7d1a34960bbb1435daf14e2` |
-| Android 1.0.0 | `a99cfffd5af1c8b395992d0e5c7ba11ef2966d1b3ee57847f4cf1fd39ab56fc7` |
-| Dezh 1.0.0 | `de571a725edc30a3912d6a484558790fd6ec4967f31d6a237147361f140bf015` |
+| Android 1.0.0 | `84909933362584dc84a01009943acb9b10fb5419d3a18e7be33bc224f41b5b8e` |
+| Dezh 1.0.0 | `470e850152315297e719cacf49838390f576ca0b5c69bf5e7a448fd76f78cf4c` |
 
 ## پشتیبانی
 
