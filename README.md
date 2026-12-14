@@ -12,11 +12,15 @@
 | --- | --- |
 | `Instagram-Page-Watcher-Setup-1.5.32.exe` | نسخهٔ نصبی. بعد از نصب از منوی شروع باز می‌شود. |
 | `Instagram-Page-Watcher-1.5.32-portable.exe` | بدون نصب. فایل را اجرا کن. |
-| `Instagram-Page-Watcher-Android-2.4.0.apk` | اپ گوشی: رصد پیج، ربات و کلیدواژه. |
+| `Instagram-Page-Watcher-Android-2.4.1.apk` | اپ گوشی: رصد پیج، ربات و کلیدواژه. |
 | `Dezh-Android-2.0.0.apk` | اپ گوشی دژ. |
 
 فایل‌ها در صفحهٔ [Releases](../../releases/latest) هم هستند.
 
+## تازه در ۲.۴.۱ (اپ گوشی)
+
+- دکمهٔ «ذخیره کوکی» در کارت ورود داشبورد اضافه شد.
+- پیام روشن وقتی اینستاگرام بدون حساب واردشده جواب نمی‌دهد.
 ## تازه در ۲.۴.۰ (اپ گوشی)
 
 - ورود به روبیکا با اکانت خودت روی گوشی: شماره و کد، بدون توکن ربات.
@@ -66,7 +70,7 @@ Get-FileHash .\Instagram-Page-Watcher-Setup-1.5.32.exe -Algorithm SHA256
 | --- | --- |
 | Setup 1.5.32 | `0397bfdc7aa9044e6bcaed89990bc1917d4665133e71b32393bc0b999df0daff` |
 | Portable 1.5.32 | `fa78a6f1070baef74b6cabd67ecf4baca1b732c2ef290e499ec3c2c1c6755ada` |
-| Android 2.4.0 | `547de072dff878db375db1ab77b2b4ff77ba5f2e7831f280b91efd307b2fc5d1` |
+| Android 2.4.1 | `c04034c0977314e25970fca701eef1b926bd680772c3c3f6ebfbb1f139445e83` |
 
 ## پشتیبانی
 
